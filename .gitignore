@@ -1,4 +1,5 @@
 grants_table.tex
+*.el
 *.bak
 *.log
 *~
